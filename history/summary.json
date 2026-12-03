@@ -5,18 +5,19 @@
     "icon": "https://raw.githubusercontent.com/Ballaual/status/master/assets/froxlor.png",
     "slug": "froxlor",
     "status": "down",
-    "uptime": "80.39%",
+    "uptime": "80.32%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
-    "uptimeYear": "54.17%",
+    "uptimeYear": "53.86%",
     "time": 695,
     "timeDay": 0,
     "timeWeek": 0,
     "timeMonth": 0,
-    "timeYear": 686,
+    "timeYear": 687,
     "dailyMinutesDown": {
-      "2026-12-02": 1141,
+      "2026-12-03": 1363,
+      "2026-12-02": 1440,
       "2026-12-01": 1440,
       "2026-11-30": 1440,
       "2026-11-29": 1440,
@@ -192,18 +193,19 @@
     "icon": "https://raw.githubusercontent.com/Ballaual/status/master/assets/pterodactyl.png",
     "slug": "pterodactyl",
     "status": "down",
-    "uptime": "69.53%",
+    "uptime": "69.46%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
     "uptimeYear": "0.00%",
-    "time": 1207,
+    "time": 1209,
     "timeDay": 0,
     "timeWeek": 0,
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-02": 1141,
+      "2026-12-03": 1363,
+      "2026-12-02": 1440,
       "2026-12-01": 1440,
       "2026-11-30": 1440,
       "2026-11-29": 1440,
@@ -566,8 +568,7 @@
       "2025-12-07": 1440,
       "2025-12-06": 1440,
       "2025-12-05": 1440,
-      "2025-12-04": 1440,
-      "2025-12-03": 1440
+      "2025-12-04": 1440
     }
   },
   {
@@ -576,16 +577,16 @@
     "icon": "https://raw.githubusercontent.com/Ballaual/status/master/assets/homepage.png",
     "slug": "homepage",
     "status": "down",
-    "uptime": "80.23%",
+    "uptime": "80.16%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "4.20%",
-    "uptimeYear": "54.41%",
+    "uptimeYear": "54.09%",
     "time": 624,
     "timeDay": 0,
     "timeWeek": 0,
     "timeMonth": 1201,
-    "timeYear": 595,
+    "timeYear": 596,
     "dailyMinutesDown": {
       "2026-11-19": 939,
       "2026-11-18": 1440,
@@ -742,7 +743,8 @@
       "2026-06-20": 1440,
       "2026-06-19": 1440,
       "2026-06-18": 684,
-      "2026-12-02": 1141,
+      "2026-12-03": 1363,
+      "2026-12-02": 1440,
       "2026-12-01": 1440,
       "2026-11-30": 1440,
       "2026-11-29": 1440,
@@ -763,7 +765,7 @@
     "icon": "https://raw.githubusercontent.com/Ballaual/status/master/assets/rspamd.png",
     "slug": "rspamd",
     "status": "down",
-    "uptime": "69.93%",
+    "uptime": "69.86%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -774,7 +776,8 @@
     "timeMonth": 1374,
     "timeYear": 178,
     "dailyMinutesDown": {
-      "2026-12-02": 1141,
+      "2026-12-03": 1363,
+      "2026-12-02": 1440,
       "2026-12-01": 1440,
       "2026-11-30": 1440,
       "2026-11-29": 1440,
@@ -1137,8 +1140,7 @@
       "2025-12-07": 1440,
       "2025-12-06": 1440,
       "2025-12-05": 1440,
-      "2025-12-04": 1440,
-      "2025-12-03": 1440
+      "2025-12-04": 1440
     }
   },
   {
@@ -1147,7 +1149,7 @@
     "icon": "https://raw.githubusercontent.com/Ballaual/status/master/assets/phpmyadmin.png",
     "slug": "php-my-admin",
     "status": "down",
-    "uptime": "67.96%",
+    "uptime": "67.90%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -1156,9 +1158,10 @@
     "timeDay": 0,
     "timeWeek": 0,
     "timeMonth": 1373,
-    "timeYear": 177,
+    "timeYear": 178,
     "dailyMinutesDown": {
-      "2026-12-02": 1141,
+      "2026-12-03": 1363,
+      "2026-12-02": 1440,
       "2026-12-01": 1440,
       "2026-11-30": 1440,
       "2026-11-29": 1440,
@@ -1521,8 +1524,7 @@
       "2025-12-07": 1440,
       "2025-12-06": 1440,
       "2025-12-05": 1440,
-      "2025-12-04": 1440,
-      "2025-12-03": 1440
+      "2025-12-04": 1440
     }
   },
   {
@@ -1531,7 +1533,7 @@
     "icon": "https://raw.githubusercontent.com/Ballaual/status/master/assets/roundcube.png",
     "slug": "roundcube",
     "status": "down",
-    "uptime": "67.84%",
+    "uptime": "67.78%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -1540,9 +1542,10 @@
     "timeDay": 0,
     "timeWeek": 0,
     "timeMonth": 1369,
-    "timeYear": 183,
+    "timeYear": 184,
     "dailyMinutesDown": {
-      "2026-12-02": 1141,
+      "2026-12-03": 1364,
+      "2026-12-02": 1440,
       "2026-12-01": 1440,
       "2026-11-30": 1440,
       "2026-11-29": 1440,
@@ -1905,8 +1908,7 @@
       "2025-12-07": 1440,
       "2025-12-06": 1440,
       "2025-12-05": 1440,
-      "2025-12-04": 1440,
-      "2025-12-03": 1440
+      "2025-12-04": 1440
     }
   },
   {
@@ -1915,7 +1917,7 @@
     "icon": "https://raw.githubusercontent.com/Ballaual/status/master/assets/ark.png",
     "slug": "ark",
     "status": "down",
-    "uptime": "49.35%",
+    "uptime": "49.30%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -1926,7 +1928,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-02": 1141,
+      "2026-12-03": 1364,
+      "2026-12-02": 1440,
       "2026-12-01": 1440,
       "2026-11-30": 1440,
       "2026-11-29": 1440,
@@ -2289,8 +2292,7 @@
       "2025-12-07": 1440,
       "2025-12-06": 1440,
       "2025-12-05": 1440,
-      "2025-12-04": 1440,
-      "2025-12-03": 1440
+      "2025-12-04": 1440
     }
   },
   {
@@ -2335,7 +2337,7 @@
     "icon": "https://raw.githubusercontent.com/Ballaual/status/master/assets/minecraft.png",
     "slug": "minecraft",
     "status": "down",
-    "uptime": "35.39%",
+    "uptime": "35.35%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -2346,7 +2348,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-02": 1142,
+      "2026-12-03": 1364,
+      "2026-12-02": 1440,
       "2026-12-01": 1440,
       "2026-11-30": 1440,
       "2026-11-29": 1440,
@@ -2709,8 +2712,7 @@
       "2025-12-07": 1440,
       "2025-12-06": 1440,
       "2025-12-05": 1440,
-      "2025-12-04": 1440,
-      "2025-12-03": 1440
+      "2025-12-04": 1440
     }
   },
   {
@@ -2719,7 +2721,7 @@
     "icon": "https://raw.githubusercontent.com/Ballaual/status/master/assets/palworld.png",
     "slug": "palworld",
     "status": "down",
-    "uptime": "16.37%",
+    "uptime": "16.36%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -2730,7 +2732,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-02": 1142,
+      "2026-12-03": 1364,
+      "2026-12-02": 1440,
       "2026-12-01": 1440,
       "2026-11-30": 1440,
       "2026-11-29": 1440,
@@ -3093,8 +3096,7 @@
       "2025-12-07": 1440,
       "2025-12-06": 1440,
       "2025-12-05": 1440,
-      "2025-12-04": 1440,
-      "2025-12-03": 1440
+      "2025-12-04": 1440
     }
   },
   {
@@ -3103,18 +3105,19 @@
     "icon": "https://raw.githubusercontent.com/Ballaual/status/master/assets/teamspeak.png",
     "slug": "teamspeak",
     "status": "down",
-    "uptime": "68.13%",
+    "uptime": "68.07%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
     "uptimeYear": "0.00%",
-    "time": 593,
+    "time": 594,
     "timeDay": 0,
     "timeWeek": 0,
     "timeMonth": 0,
     "timeYear": 263,
     "dailyMinutesDown": {
-      "2026-12-02": 1142,
+      "2026-12-03": 1364,
+      "2026-12-02": 1440,
       "2026-12-01": 1440,
       "2026-11-30": 1440,
       "2026-11-29": 1440,
@@ -3477,8 +3480,7 @@
       "2025-12-07": 1440,
       "2025-12-06": 1440,
       "2025-12-05": 1440,
-      "2025-12-04": 1440,
-      "2025-12-03": 1440
+      "2025-12-04": 1440
     }
   }
 ]
